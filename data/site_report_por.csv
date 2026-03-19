@@ -1,0 +1,101 @@
+record_id,site,equipment_type,equipment_id,inspection_date,status,operating_hours,pressure_psi,temperature_c,technician_id,maintenance_due,notes
+POR-0001,Port Harcourt Hub,Generator,EQ-6500,2023-01-06,Operational,8251.4,206.9,92.9,TECH-004,2024-08-23,Filter replaced
+POR-0002,Port Harcourt Hub,Heat Exchanger,EQ-9967,2023-11-06,Operational,7713.2,61.3,113.8,TECH-003,2023-02-06,
+POR-0003,Port Harcourt Hub,Valve,EQ-9598,2023-03-17,Operational,8310.9,264.7,170.0,TECH-002,2023-03-04,Filter replaced
+POR-0004,Port Harcourt Hub,Generator,EQ-8560,2023-11-09,Operational,3524.8,307.2,125.8,TECH-005,2023-05-13,Oil change completed
+POR-0005,Port Harcourt Hub,Compressor,EQ-9484,2023-01-05,Under Maintenance,2778.5,286.2,127.9,TECH-020,2023-06-28,Oil change completed
+POR-0006,Port Harcourt Hub,Separator,EQ-2068,2023-03-03,Under Maintenance,8021.5,356.9,100.6,TECH-002,2023-11-29,Minor vibration noted
+POR-0007,Port Harcourt Hub,Compressor,EQ-2073,2023-10-16,Standby,4485.7,278.4,80.6,TECH-003,2023-08-26,Minor vibration noted
+POR-0008,Port Harcourt Hub,Separator,EQ-1119,2023-09-11,Operational,7362.6,216.5,486.5531281934917,TECH-007,2023-02-01,Minor vibration noted
+POR-0009,Port Harcourt Hub,Valve,EQ-7616,2023-03-28,Under Maintenance,4580.0,365.9,160.4,TECH-020,2023-06-20,Calibration performed
+POR-0010,Port Harcourt Hub,Heat Exchanger,EQ-9555,2023-10-27,Standby,2737.1,308.2,173.4,TECH-018,2023-08-29,Routine check
+POR-0011,Port Harcourt Hub,Generator,EQ-3602,2023-09-26,Operational,5123.1,340.5,134.7,TECH-003,2024-08-29,Oil change completed
+POR-0012,Port Harcourt Hub,Generator,EQ-1049,2023-04-01,Operational,8378.6,411.6,50.5,TECH-019,2023-07-29,Routine check
+POR-0013,Port Harcourt Hub,Generator,EQ-4004,2023-12-02,Operational,8059.4,373.1,40.9,TECH-017,2023-05-27,Routine check
+POR-0014,Port Harcourt Hub,Heat Exchanger,EQ-5946,2023-11-06,Operational,3552.8,189.2,166.2,TECH-016,2024-05-08,Minor vibration noted
+POR-0015,Port Harcourt Hub,Generator,EQ-5405,2023-12-12,Under Maintenance,3537.8,157.9,64.7,TECH-007,2024-05-02,Routine check
+POR-0016,Port Harcourt Hub,Pump,EQ-4900,2023-07-11,Standby,486.1,125.4,93.1,TECH-014,2023-02-09,Routine check
+POR-0017,Port Harcourt Hub,Generator,EQ-4097,2023-06-15,Under Maintenance,7369.2,460.0,97.2,TECH-020,2024-05-17,Minor vibration noted
+POR-0018,Port Harcourt Hub,Heat Exchanger,EQ-8387,2023-02-19,Operational,5079.4,426.1,69.9,TECH-009,2023-06-15,Minor vibration noted
+POR-0019,Port Harcourt Hub,Valve,EQ-8596,2023-03-07,Operational,4900.6,276.9,79.9,TECH-020,2024-09-01,Oil change completed
+POR-0020,Port Harcourt Hub,Generator,EQ-9812,2023-09-01,Under Maintenance,8716.7,176.0,158.5,TECH-017,2023-01-31,Minor vibration noted
+POR-0021,Port Harcourt Hub,Separator,EQ-7903,2023-03-09,Operational,7940.1,73.2,75.6,TECH-018,2023-03-12,Routine check
+POR-0022,Port Harcourt Hub,Heat Exchanger,EQ-8932,2023-08-15,Operational,2946.5,201.2,21.8,TECH-018,2024-03-12,Routine check
+POR-0023,Port Harcourt Hub,Pump,EQ-8887,2023-05-14,Operational,4699.5,268.9,142.2,TECH-011,2024-09-21,Routine check
+POR-0024,Port Harcourt Hub,Compressor,EQ-2223,2023-03-28,Under Maintenance,2855.8,89.6,81.2,TECH-001,2024-05-14,Routine check
+POR-0025,Port Harcourt Hub,Compressor,EQ-8023,2023-08-18,Standby,1942.0,168.0,40.3,TECH-017,2024-03-25,Routine check
+POR-0026,Port Harcourt Hub,Heat Exchanger,EQ-8552,2023-11-19,Under Maintenance,2926.7,233.9,109.7,TECH-018,2023-02-10,Minor vibration noted
+POR-0027,Port Harcourt Hub,Heat Exchanger,EQ-6322,2023-02-06,Decommissioned,6663.1,72.9,116.6,TECH-010,2023-11-26,Oil change completed
+POR-0023,Port Harcourt Hub,Separator,EQ-1482,2023-12-21,Operational,6367.0,53.3,96.9,TECH-014,2023-07-25,Routine check
+POR-0029,Port Harcourt Hub,Separator,EQ-1548,2023-04-10,Operational,531.8,423.7,175.0,TECH-005,2023-08-20,Minor vibration noted
+POR-0030,Port Harcourt Hub,Generator,EQ-5020,2023-06-19,Operational,1265.8,495.9,100.2,TECH-010,2024-02-28,Minor vibration noted
+POR-0031,Port Harcourt Hub,Generator,EQ-9343,2023-11-13,Operational,6188.7,400.9,172.2,TECH-008,2023-05-19,Routine check
+POR-0032,Port Harcourt Hub,Valve,EQ-9794,2023-11-30,Operational,8089.4,269.4,90.1,TECH-013,2024-08-07,Minor vibration noted
+POR-0033,Port Harcourt Hub,Heat Exchanger,EQ-1957,2023-12-17,Standby,8291.5,357.2,164.3,TECH-011,2023-11-26,Minor vibration noted
+POR-0034,Port Harcourt Hub,Valve,EQ-9574,2023-05-22,Under Maintenance,7624.3,332.9,33.9,TECH-018,2024-06-06,Calibration performed
+POR-0035,Port Harcourt Hub,Pump,EQ-6699,2023-12-03,Operational,1029.8,101.5,166.2,TECH-011,2024-04-26,Filter replaced
+POR-0036,Port Harcourt Hub,Heat Exchanger,EQ-3861,2023-09-28,Under Maintenance,499.7,267.7,114.6,TECH-017,2023-03-31,Routine check
+POR-0037,Port Harcourt Hub,Valve,EQ-3660,2023-04-14,Operational,1362.0,205.8,45.6,TECH-009,2023-11-02,Filter replaced
+POR-0038,Port Harcourt Hub,Separator,EQ-5632,2023-02-01,Operational,4373.1,424.0,165.8,TECH-009,2024-09-22,Routine check
+POR-0039,Port Harcourt Hub,Generator,EQ-1824,2023-09-22,Operational,1681.5,365.0,167.4,TECH-015,2024-08-13,
+POR-0040,Port Harcourt Hub,Pump,EQ-6394,2023-01-20,Operational,6377.2,225.4,33.6,TECH-007,2024-06-04,Oil change completed
+POR-0041,Port Harcourt Hub,Valve,EQ-7171,2023-04-25,Under Maintenance,1803.0,301.9,178.8,TECH-001,2023-03-21,Oil change completed
+POR-0042,Port Harcourt Hub,Generator,EQ-6820,2023-04-16,Operational,4084.3,273.0,167.2,TECH-005,2024-10-17,Calibration performed
+POR-0043,Port Harcourt Hub,Pump,EQ-1071,2023-08-28,Under Maintenance,2917.6,175.2,133.5,TECH-006,2023-09-24,Oil change completed
+POR-0044,Port Harcourt Hub,Generator,EQ-1523,2023-01-27,Under Maintenance,1436.1,321.0,29.3,,2023-02-21,Filter replaced
+POR-0045,Port Harcourt Hub,Generator,EQ-2655,2023-03-10,Operational,7098.6,276.6,111.5,TECH-004,2024-09-08,Oil change completed
+POR-0046,Port Harcourt Hub,Compressor,EQ-3874,2023-09-16,Under Maintenance,5779.2,140.8,159.5,TECH-009,2023-08-29,Calibration performed
+POR-0047,Port Harcourt Hub,Heat Exchanger,EQ-8515,2023-03-31,Operational,7229.3,299.0,33.1,TECH-012,2023-09-21,Routine check
+POR-0048,Port Harcourt Hub,Pump,EQ-2525,2023-07-11,Operational,1665.0,286.4,139.3,,2023-07-08,Filter replaced
+POR-0044,Port Harcourt Hub,Separator,EQ-7298,2023-01-13,Operational,1969.0,306.4,84.8,TECH-008,2023-05-11,Routine check
+POR-0050,Port Harcourt Hub,Valve,EQ-4591,2023-01-13,Operational,5505.9,470.3,165.3,TECH-001,2023-12-06,Minor vibration noted
+POR-0051,Port Harcourt Hub,Compressor,EQ-1749,2023-04-18,Decommissioned,4113.9,293.5,74.1,TECH-012,2023-10-07,Oil change completed
+POR-0052,Port Harcourt Hub,Separator,EQ-9360,2023-07-09,Under Maintenance,724.9,334.6,31.7,TECH-014,2024-02-24,Oil change completed
+POR-0053,Port Harcourt Hub,Valve,EQ-9585,2023-12-06,Operational,4081.1,456.5,174.6,TECH-017,2023-02-03,Calibration performed
+POR-0054,Port Harcourt Hub,Separator,EQ-1032,2023-05-20,Under Maintenance,364.2,217.6,66.4,TECH-011,2023-04-29,Routine check
+POR-0055,Port Harcourt Hub,Generator,EQ-3835,2023-08-07,Operational,3439.2,89.5,94.7,TECH-020,2024-02-16,Routine check
+POR-0056,Port Harcourt Hub,Separator,EQ-7447,2023-12-14,Operational,1563.4,199.6,144.8,TECH-012,2023-03-28,Oil change completed
+POR-0057,Port Harcourt Hub,Valve,EQ-7236,2023-01-15,Operational,3401.1,120.0,146.7,TECH-012,2024-07-14,Routine check
+POR-0058,Port Harcourt Hub,Compressor,EQ-6664,2023-08-15,Operational,5314.1,258.8,31.5,TECH-017,2023-03-29,Minor vibration noted
+POR-0059,Port Harcourt Hub,Valve,EQ-8572,2023-10-08,Under Maintenance,2164.3,366.7,94.3,TECH-016,2024-12-04,Filter replaced
+POR-0060,Port Harcourt Hub,Generator,EQ-4967,2023-05-30,Decommissioned,3649.6,296.4,31.7,TECH-016,2023-04-15,Minor vibration noted
+POR-0061,Port Harcourt Hub,Compressor,EQ-6442,2023-03-11,Decommissioned,1508.1,97.0,126.4,TECH-012,2024-01-31,Filter replaced
+POR-0062,Port Harcourt Hub,Separator,EQ-4633,2023-08-30,Operational,8076.7,99.2,71.2,TECH-017,2024-05-08,Minor vibration noted
+POR-0063,Port Harcourt Hub,Pump,EQ-4469,2023-05-12,Operational,4501.4,120.5,52.9,TECH-013,2023-07-18,Minor vibration noted
+POR-0064,Port Harcourt Hub,Valve,EQ-1044,2023-03-30,Operational,6931.5,286.7,125.8,TECH-002,2024-01-21,Minor vibration noted
+POR-0065,Port Harcourt Hub,Separator,EQ-4895,2023-02-13,Standby,6529.2,303.6,63.7,TECH-004,2024-10-09,Oil change completed
+POR-0066,Port Harcourt Hub,Compressor,EQ-3183,2023-09-11,Decommissioned,7253.7,85.4,70.7,TECH-018,2024-09-02,Routine check
+POR-0067,Port Harcourt Hub,Generator,EQ-8356,2023-03-09,Under Maintenance,563.7,184.0,26.1,TECH-009,2024-11-07,Routine check
+POR-0068,Port Harcourt Hub,Generator,EQ-6315,2023-11-14,Decommissioned,7307.0,319.0,124.7,TECH-001,2024-07-31,Oil change completed
+POR-0069,Port Harcourt Hub,Separator,EQ-6286,2023-11-14,Operational,6671.7,169.8,119.9,TECH-012,2023-02-13,Filter replaced
+POR-0070,Port Harcourt Hub,Heat Exchanger,EQ-1897,2023-11-12,Operational,7124.0,488.4,51.7,,2024-03-02,Filter replaced
+POR-0071,Port Harcourt Hub,Valve,EQ-2933,2023-02-11,Decommissioned,5025.6,310.3,60.9,TECH-003,2024-12-23,Filter replaced
+POR-0072,Port Harcourt Hub,Heat Exchanger,EQ-6791,2023-10-21,Operational,4642.1,204.8,89.8,TECH-012,2024-02-26,Routine check
+POR-0073,Port Harcourt Hub,Valve,EQ-6260,2023-05-02,Operational,5350.5,171.2,37.2,TECH-002,2024-10-20,Oil change completed
+POR-0074,Port Harcourt Hub,Pump,EQ-2599,2023-09-05,Operational,5059.8,-999.0,20.7,TECH-011,2024-06-10,Oil change completed
+POR-0075,Port Harcourt Hub,Heat Exchanger,EQ-4897,2023-02-16,Under Maintenance,3664.3,73.7,136.5,TECH-015,2024-01-10,Minor vibration noted
+POR-0076,Port Harcourt Hub,Separator,EQ-7055,2023-04-25,Operational,4476.5,170.2,89.9,TECH-010,2024-10-06,Filter replaced
+POR-0077,Port Harcourt Hub,Generator,EQ-8293,2023-04-01,Under Maintenance,6319.7,74.1,24.5,TECH-016,2023-06-21,Minor vibration noted
+POR-0078,Port Harcourt Hub,Generator,EQ-5212,2023-12-21,Under Maintenance,2346.0,412.6,154.4,TECH-009,2024-02-04,Calibration performed
+POR-0079,Port Harcourt Hub,Pump,EQ-9189,2023-05-11,Decommissioned,6419.5,190.1,61.3,TECH-016,2024-01-04,Calibration performed
+POR-0080,Port Harcourt Hub,Pump,EQ-2247,2023-01-27,Decommissioned,1506.5,262.9,114.7,TECH-010,2024-06-07,Routine check
+POR-0081,Port Harcourt Hub,Heat Exchanger,EQ-9302,2023-10-19,Operational,263.7,454.8,36.9,TECH-020,2024-04-29,Minor vibration noted
+POR-0082,Port Harcourt Hub,Compressor,EQ-1141,2023-03-27,Under Maintenance,2612.0,94.6,62.6,TECH-008,2024-05-22,
+POR-0083,Port Harcourt Hub,Generator,EQ-4744,2023-03-03,Operational,4411.4,110.2,48.9,TECH-014,2024-01-13,Filter replaced
+POR-0084,Port Harcourt Hub,Pump,EQ-2951,2023-10-20,Under Maintenance,102.1,349.4,171.7,TECH-005,2024-07-13,Oil change completed
+POR-0085,Port Harcourt Hub,Heat Exchanger,EQ-1558,2023-01-13,Under Maintenance,8463.7,434.0,120.6,TECH-015,2024-10-25,Calibration performed
+POR-0086,Port Harcourt Hub,Compressor,EQ-9719,2023-12-30,Standby,5983.1,447.8,89.6,TECH-008,2023-04-05,Oil change completed
+POR-0087,Port Harcourt Hub,Heat Exchanger,EQ-5813,2023-09-09,Operational,7360.5,273.9,158.2,TECH-007,2024-12-30,Minor vibration noted
+POR-0088,Port Harcourt Hub,Pump,EQ-5238,2023-11-07,Operational,8756.3,310.5,46.9,TECH-012,2024-08-24,Oil change completed
+POR-0089,Port Harcourt Hub,Generator,EQ-7243,2023-07-06,Standby,3462.3,332.6,115.9,TECH-015,2023-07-25,Routine check
+POR-0090,Port Harcourt Hub,Pump,EQ-5732,2023-11-27,Standby,3373.2,70.0,32.2,TECH-019,2023-02-24,Filter replaced
+POR-0091,Port Harcourt Hub,Generator,EQ-1014,2023-05-11,Operational,2216.4,157.5,72.7,TECH-012,2024-06-30,Minor vibration noted
+POR-0092,Port Harcourt Hub,Generator,EQ-8599,2023-08-04,Operational,8054.3,496.8,119.4,TECH-006,2023-06-14,
+POR-0093,Port Harcourt Hub,Generator,EQ-6707,2023-09-25,Operational,559.4,147.7,104.5,TECH-004,2023-12-05,Minor vibration noted
+POR-0094,Port Harcourt Hub,Pump,EQ-1237,2023-04-10,Under Maintenance,2634.5,283.5,60.2,TECH-011,2024-03-11,Minor vibration noted
+POR-0095,Port Harcourt Hub,Valve,EQ-8594,2023-04-12,Operational,6832.8,71.7,173.0,TECH-007,2023-05-04,Routine check
+POR-0096,Port Harcourt Hub,Generator,EQ-4523,2023-08-23,Under Maintenance,5820.1,63.6,25.8,TECH-006,2023-05-22,Minor vibration noted
+POR-0097,Port Harcourt Hub,Valve,EQ-6103,2023-11-20,Operational,1760.9,108.8,44.6,TECH-007,2024-08-29,Oil change completed
+POR-0098,Port Harcourt Hub,Valve,EQ-5186,2023-09-18,Under Maintenance,7183.4,76.6,32.9,TECH-007,2024-10-03,Routine check
+POR-0099,Port Harcourt Hub,Separator,EQ-8096,2023-02-09,Under Maintenance,5288.8,301.9,49.7,TECH-003,2024-07-09,Filter replaced
+POR-0100,Port Harcourt Hub,Generator,EQ-5635,2023-04-02,Operational,3753.6,262.0,76.0,TECH-009,2023-09-20,Routine check

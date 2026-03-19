@@ -1,0 +1,101 @@
+record_id,site,equipment_type,equipment_id,inspection_date,status,operating_hours,pressure_psi,temperature_c,technician_id,maintenance_due,notes
+KAD-0001,Kaduna North,Valve,EQ-4978,2023-06-24,Under Maintenance,7152.2,142.4,165.2,TECH-013,2024-12-22,Filter replaced
+KAD-0002,Kaduna North,Heat Exchanger,EQ-6181,2023-12-25,Operational,1593.1,432.5,151.2,TECH-008,2024-08-24,
+KAD-0003,Kaduna North,Valve,EQ-2962,2023-08-10,Operational,1390.3,303.8,33.9,TECH-002,2023-06-02,Filter replaced
+KAD-0004,Kaduna North,Generator,EQ-8877,2023-08-29,Operational,1038.5,479.4,22.9,TECH-015,2023-07-02,Routine check
+KAD-0005,Kaduna North,Compressor,EQ-3074,2023-04-21,Standby,8343.5,377.3,96.2,TECH-005,2024-08-20,Filter replaced
+KAD-0006,Kaduna North,Heat Exchanger,EQ-9223,2023-07-01,Operational,7290.5,389.2,480.27186882882825,TECH-017,2023-11-13,Routine check
+KAD-0007,Kaduna North,Valve,EQ-7660,2023-07-31,Operational,7586.3,328.7,168.9,TECH-007,2023-07-04,Filter replaced
+KAD-0003,Kaduna North,Valve,EQ-8292,2023-03-10,Operational,4882.9,206.8,70.7,TECH-018,2023-10-31,Calibration performed
+KAD-0009,Kaduna North,Generator,EQ-5067,2023-03-25,Operational,580.0,52.3,126.4,TECH-012,2023-11-15,Calibration performed
+KAD-0010,Kaduna North,Separator,EQ-3133,2023-09-30,Operational,2682.1,-999.0,85.3,TECH-016,2023-12-05,Minor vibration noted
+KAD-0011,Kaduna North,Pump,EQ-3542,2023-08-20,Operational,750.3,430.0,117.3,,2023-03-06,Oil change completed
+KAD-0012,Kaduna North,Valve,EQ-4811,2023-02-04,Operational,5224.0,250.4,110.6,TECH-001,2024-09-16,Calibration performed
+KAD-0013,Kaduna North,Separator,EQ-7622,2023-04-07,Operational,2267.3,87.9,160.5,TECH-003,2024-12-28,Routine check
+KAD-0014,Kaduna North,Heat Exchanger,EQ-4836,2023-02-05,Standby,5880.6,100.4,125.8,TECH-007,2023-08-12,Routine check
+KAD-0015,Kaduna North,Separator,EQ-8084,2023-04-04,Under Maintenance,4332.1,250.8,77.9,TECH-004,2023-09-17,Oil change completed
+KAD-0016,Kaduna North,Separator,EQ-3581,2023-03-04,Operational,3775.5,426.9,177.6,TECH-007,2023-05-22,Oil change completed
+KAD-0017,Kaduna North,Valve,EQ-5133,2023-12-16,Operational,3883.1,171.7,75.1,TECH-020,2023-05-16,Minor vibration noted
+KAD-0018,Kaduna North,Generator,EQ-5691,2023-02-22,Operational,6149.2,270.3,58.9,TECH-016,2024-02-02,Minor vibration noted
+KAD-0019,Kaduna North,Generator,EQ-1279,2023-04-30,Under Maintenance,6946.2,412.8,172.8,TECH-001,2024-09-26,Calibration performed
+KAD-0020,Kaduna North,Separator,EQ-9141,2023-12-10,Operational,3818.4,337.8,123.1,TECH-006,2023-07-07,Filter replaced
+KAD-0021,Kaduna North,Compressor,EQ-4421,2023-01-05,Under Maintenance,444.3,489.7,79.8,TECH-010,2024-03-21,Minor vibration noted
+KAD-0022,Kaduna North,Valve,EQ-4886,2023-07-04,Standby,6200.2,181.0,162.8,TECH-003,2023-07-27,Filter replaced
+KAD-0023,Kaduna North,Heat Exchanger,EQ-2068,2023-12-28,Operational,8271.3,236.5,121.7,TECH-013,2023-03-11,Calibration performed
+KAD-0024,Kaduna North,Heat Exchanger,EQ-2626,2023-02-18,Operational,3525.8,58.7,104.0,TECH-012,2024-06-02,Routine check
+KAD-0025,Kaduna North,Compressor,EQ-9494,2023-10-29,Operational,991.8,79.8,112.5,TECH-014,2024-12-22,Routine check
+KAD-0026,Kaduna North,Heat Exchanger,EQ-5622,2023-05-24,Operational,2749.9,174.2,32.3,TECH-008,2024-11-28,Calibration performed
+KAD-0027,Kaduna North,Compressor,EQ-7207,2023-03-21,Operational,6060.4,393.8,58.4,TECH-014,2024-02-28,Minor vibration noted
+KAD-0028,Kaduna North,Compressor,EQ-2987,2023-02-03,Operational,5400.9,158.5,138.9,TECH-005,2024-01-05,Minor vibration noted
+KAD-0029,Kaduna North,Pump,EQ-8509,2023-03-21,Operational,6396.0,303.2,150.4,TECH-008,2023-04-07,Filter replaced
+KAD-0030,Kaduna North,Compressor,EQ-9387,2023-07-21,Operational,2475.9,89.4,39.0,TECH-016,2023-11-12,Filter replaced
+KAD-0031,Kaduna North,Generator,EQ-9500,2023-03-17,Operational,1616.3,198.5,112.2,TECH-007,2024-06-21,Oil change completed
+KAD-0032,Kaduna North,Separator,EQ-4184,2023-01-07,Standby,7416.4,348.9,76.2,TECH-007,2024-12-10,Calibration performed
+KAD-0033,Kaduna North,Pump,EQ-3276,2023-08-22,Decommissioned,2476.6,408.2,99.6,TECH-011,2023-07-24,Routine check
+KAD-0034,Kaduna North,Valve,EQ-6077,2023-05-13,Operational,6615.2,194.9,34.5,TECH-017,2024-04-04,Minor vibration noted
+KAD-0035,Kaduna North,Valve,EQ-3946,2023-12-11,Operational,6430.3,326.1,77.7,TECH-014,2024-04-17,Oil change completed
+KAD-0036,Kaduna North,Heat Exchanger,EQ-7332,2023-08-20,Under Maintenance,6225.5,253.0,72.9,TECH-011,2024-12-09,Routine check
+KAD-0037,Kaduna North,Separator,EQ-9095,2023-09-10,Operational,8487.3,343.6,86.2,TECH-020,2024-08-12,Filter replaced
+KAD-0038,Kaduna North,Compressor,EQ-3472,2023-03-04,Operational,5346.0,129.5,72.3,TECH-017,2024-01-19,Oil change completed
+KAD-0039,Kaduna North,Pump,EQ-7907,2023-12-22,Under Maintenance,2259.9,105.5,47.4,TECH-011,2024-08-23,Routine check
+KAD-0040,Kaduna North,Valve,EQ-5658,2023-08-10,Operational,8269.5,213.8,164.2,TECH-014,2024-09-25,Filter replaced
+KAD-0041,Kaduna North,Compressor,EQ-2490,2023-06-03,Operational,6586.1,159.4,109.5,TECH-010,2023-08-28,Routine check
+KAD-0042,Kaduna North,Separator,EQ-5193,2023-02-08,Under Maintenance,8735.1,432.8,31.2,TECH-009,2024-12-16,Routine check
+KAD-0043,Kaduna North,Heat Exchanger,EQ-8577,2023-12-30,Operational,1518.4,291.2,23.8,TECH-017,2023-05-25,Minor vibration noted
+KAD-0044,Kaduna North,Heat Exchanger,EQ-8104,2023-01-30,Operational,7631.9,61.4,161.4,TECH-012,2023-05-16,Routine check
+KAD-0045,Kaduna North,Pump,EQ-6483,2023-10-05,Operational,108.0,471.4,153.7,TECH-001,2024-10-10,Minor vibration noted
+KAD-0046,Kaduna North,Heat Exchanger,EQ-4839,2023-07-06,Operational,8655.0,60.1,138.0,TECH-005,2024-04-19,Oil change completed
+KAD-0047,Kaduna North,Compressor,EQ-6703,2023-10-09,Operational,5853.8,340.7,38.3,TECH-006,2023-05-08,Routine check
+KAD-0048,Kaduna North,Compressor,EQ-6028,2023-02-16,Decommissioned,8624.1,132.8,158.2,TECH-016,2023-02-06,Routine check
+KAD-0049,Kaduna North,Heat Exchanger,EQ-3262,2023-01-04,Operational,470.8,291.3,177.1,TECH-013,2023-06-17,Routine check
+KAD-0050,Kaduna North,Generator,EQ-1932,2023-03-16,Under Maintenance,3406.2,102.3,86.0,TECH-014,2023-03-21,Minor vibration noted
+KAD-0051,Kaduna North,Compressor,EQ-7536,2023-11-17,Operational,2170.4,196.7,108.1,TECH-002,2023-11-26,Oil change completed
+KAD-0052,Kaduna North,Compressor,EQ-8449,2023-05-18,Decommissioned,2929.1,451.9,51.4,TECH-019,2024-03-05,Routine check
+KAD-0053,Kaduna North,Pump,EQ-4058,2023-12-02,Operational,703.3,335.8,147.2,TECH-010,2024-02-25,Oil change completed
+KAD-0054,Kaduna North,Compressor,EQ-5838,2023-10-06,Operational,7477.3,127.4,83.7,,2023-11-21,Oil change completed
+KAD-0055,Kaduna North,Pump,EQ-5044,2023-12-10,Under Maintenance,3206.8,309.7,161.4,TECH-010,2024-11-21,Routine check
+KAD-0056,Kaduna North,Separator,EQ-4615,2023-07-08,Operational,3709.9,374.1,149.1,TECH-018,2023-11-13,Oil change completed
+KAD-0057,Kaduna North,Compressor,EQ-6908,2023-06-17,Operational,4208.6,398.8,46.4,TECH-011,2023-08-04,Routine check
+KAD-0058,Kaduna North,Pump,EQ-3050,2023-10-29,Under Maintenance,6812.5,439.2,48.7,TECH-019,2024-12-22,Routine check
+KAD-0059,Kaduna North,Generator,EQ-4637,2023-12-23,Operational,7236.3,324.4,173.5,TECH-010,2024-05-01,Filter replaced
+KAD-0060,Kaduna North,Heat Exchanger,EQ-5412,2023-01-13,Operational,1782.0,171.1,79.6,TECH-020,2024-01-24,Calibration performed
+KAD-0061,Kaduna North,Heat Exchanger,EQ-1746,2023-03-03,Under Maintenance,8523.7,115.1,100.0,TECH-008,2023-09-04,Minor vibration noted
+KAD-0062,Kaduna North,Valve,EQ-7414,2023-02-25,Operational,4911.1,332.0,43.7,TECH-007,2024-09-24,Routine check
+KAD-0063,Kaduna North,Valve,EQ-1755,2023-03-07,Operational,1857.1,124.5,118.1,TECH-002,2023-07-18,Routine check
+KAD-0064,Kaduna North,Heat Exchanger,EQ-3505,2023-01-05,Operational,1723.1,464.3,80.9,TECH-018,2024-01-05,Filter replaced
+KAD-0065,Kaduna North,Generator,EQ-6763,2023-04-07,Operational,5354.6,142.8,143.9,TECH-001,2023-04-14,Filter replaced
+KAD-0066,Kaduna North,Separator,EQ-3343,2023-05-19,Operational,7540.1,183.7,152.5,TECH-015,2023-11-04,Routine check
+KAD-0067,Kaduna North,Separator,EQ-8615,2023-05-18,Operational,7100.3,164.7,158.1,TECH-007,2023-06-03,Minor vibration noted
+KAD-0068,Kaduna North,Generator,EQ-6819,2023-07-29,Operational,1717.9,237.8,158.2,TECH-009,2024-04-24,Filter replaced
+KAD-0069,Kaduna North,Heat Exchanger,EQ-3534,2023-07-02,Operational,7004.5,498.7,159.4,TECH-010,2023-07-24,Routine check
+KAD-0070,Kaduna North,Pump,EQ-6798,2023-10-25,Operational,7810.8,347.6,27.1,TECH-011,2024-03-11,Filter replaced
+KAD-0071,Kaduna North,Separator,EQ-6579,2023-05-26,Operational,2766.4,381.8,57.7,TECH-018,2024-01-11,Calibration performed
+KAD-0072,Kaduna North,Pump,EQ-7535,2023-09-23,Operational,2313.1,269.3,63.2,TECH-020,2023-08-10,Routine check
+KAD-0073,Kaduna North,Valve,EQ-2527,2023-10-20,Standby,2790.0,239.6,134.1,TECH-011,2024-01-28,Routine check
+KAD-0074,Kaduna North,Heat Exchanger,EQ-5952,2023-05-28,Operational,8300.5,315.1,47.7,TECH-020,2023-03-11,Routine check
+KAD-0075,Kaduna North,Generator,EQ-8678,2023-06-14,Operational,8559.0,168.7,100.2,TECH-017,2023-04-17,Oil change completed
+KAD-0076,Kaduna North,Compressor,EQ-2605,2023-08-05,Operational,1823.5,77.3,82.5,TECH-014,2023-05-15,Calibration performed
+KAD-0077,Kaduna North,Pump,EQ-6234,2023-03-26,Under Maintenance,8144.5,441.3,111.4,TECH-013,2023-05-15,Routine check
+KAD-0078,Kaduna North,Pump,EQ-4298,2023-12-11,Operational,1194.9,288.5,155.9,TECH-015,2023-11-17,Calibration performed
+KAD-0079,Kaduna North,Heat Exchanger,EQ-9603,2023-02-09,Standby,2534.7,127.8,162.3,TECH-016,2024-04-29,Oil change completed
+KAD-0080,Kaduna North,Separator,EQ-2922,2023-06-23,Operational,8374.9,263.6,124.0,TECH-009,2024-12-09,Calibration performed
+KAD-0081,Kaduna North,Valve,EQ-5320,2023-11-11,Operational,4247.7,120.9,23.3,TECH-016,2023-08-22,Filter replaced
+KAD-0077,Kaduna North,Separator,EQ-5220,2023-12-02,Standby,1532.3,313.9,77.5,TECH-005,2023-02-21,Oil change completed
+KAD-0083,Kaduna North,Compressor,EQ-6078,2023-03-04,Under Maintenance,370.7,404.8,84.9,TECH-010,2023-02-06,
+KAD-0084,Kaduna North,Heat Exchanger,EQ-6516,2023-11-23,Under Maintenance,6600.3,59.2,95.0,TECH-017,2024-12-20,Routine check
+KAD-0085,Kaduna North,Valve,EQ-3501,2023-11-18,Operational,1072.7,200.2,143.5,TECH-020,2023-05-28,Oil change completed
+KAD-0086,Kaduna North,Valve,EQ-3001,2023-03-30,Operational,2412.6,424.3,43.5,TECH-018,2023-08-22,Filter replaced
+KAD-0087,Kaduna North,Heat Exchanger,EQ-7067,2023-05-21,Standby,6893.0,273.3,57.0,TECH-002,2023-03-16,Calibration performed
+KAD-0088,Kaduna North,Valve,EQ-5017,2023-03-16,Under Maintenance,3558.0,304.9,27.0,TECH-010,2023-03-03,Filter replaced
+KAD-0089,Kaduna North,Separator,EQ-7345,2023-01-21,Operational,8596.6,466.5,131.6,TECH-010,2023-10-05,Minor vibration noted
+KAD-0090,Kaduna North,Valve,EQ-3426,2023-02-16,Under Maintenance,3317.1,231.6,77.7,TECH-018,2023-10-08,Oil change completed
+KAD-0091,Kaduna North,Heat Exchanger,EQ-7947,2023-04-30,Under Maintenance,5488.3,483.5,79.7,TECH-009,2024-06-26,Filter replaced
+KAD-0092,Kaduna North,Pump,EQ-1635,2023-07-08,Decommissioned,8175.0,65.9,105.3,TECH-017,2023-10-18,Filter replaced
+KAD-0093,Kaduna North,Compressor,EQ-2432,2023-05-07,Operational,6223.0,403.5,66.0,,2024-12-09,Minor vibration noted
+KAD-0094,Kaduna North,Pump,EQ-6119,2023-12-31,Operational,4964.2,103.2,153.2,TECH-006,2023-04-24,Oil change completed
+KAD-0095,Kaduna North,Generator,EQ-7645,2023-05-08,Operational,2469.8,357.0,93.3,TECH-004,2024-08-03,Routine check
+KAD-0096,Kaduna North,Generator,EQ-4539,2023-05-26,Operational,3100.9,198.3,64.4,TECH-020,2023-02-19,Filter replaced
+KAD-0097,Kaduna North,Pump,EQ-3278,2023-10-14,Under Maintenance,362.3,274.6,156.1,TECH-004,2024-10-16,Filter replaced
+KAD-0098,Kaduna North,Generator,EQ-8803,2023-08-12,Operational,2323.9,422.5,137.2,TECH-005,2024-12-02,Routine check
+KAD-0099,Kaduna North,Generator,EQ-8317,2023-11-28,Operational,3033.2,353.0,84.7,TECH-016,2024-02-06,Routine check
+KAD-0100,Kaduna North,Separator,EQ-6797,2023-02-20,Operational,2177.6,442.0,55.2,TECH-013,2023-03-30,Calibration performed

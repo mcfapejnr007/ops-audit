@@ -1,0 +1,101 @@
+record_id,site,equipment_type,equipment_id,inspection_date,status,operating_hours,pressure_psi,temperature_c,technician_id,maintenance_due,notes
+LEK-0001,Lekki Depot,Generator,EQ-1478,2023-11-19,Operational,8046.3,439.5,110.3,TECH-015,2024-12-23,Routine check
+LEK-0002,Lekki Depot,Compressor,EQ-7343,2023-01-20,Operational,1297.5,398.3,167.8,TECH-009,2024-12-02,Minor vibration noted
+LEK-0003,Lekki Depot,Generator,EQ-8765,2023-08-05,Under Maintenance,3317.8,169.5,86.8,TECH-009,2024-07-18,
+LEK-0004,Lekki Depot,Separator,EQ-6975,2023-10-16,Operational,3019.6,338.8,163.1,TECH-003,2024-09-03,
+LEK-0005,Lekki Depot,Separator,EQ-6503,2023-06-02,Under Maintenance,2175.0,90.2,107.0,,2024-10-09,Oil change completed
+LEK-0006,Lekki Depot,Heat Exchanger,EQ-8871,2023-06-09,Operational,6986.7,234.0,45.8,TECH-019,2024-10-23,Routine check
+LEK-0007,Lekki Depot,Generator,EQ-1888,2023-12-04,Operational,3785.4,397.7,168.7,TECH-003,2023-06-08,Oil change completed
+LEK-0008,Lekki Depot,Heat Exchanger,EQ-9917,2023-06-11,Operational,2905.7,495.7,46.9,TECH-012,2023-04-02,Oil change completed
+LEK-0009,Lekki Depot,Compressor,EQ-2556,2023-07-04,Operational,4250.4,163.9,82.3,TECH-008,2023-03-19,Routine check
+LEK-0010,Lekki Depot,Valve,EQ-3812,2023-05-07,Decommissioned,7444.6,358.8,79.8,TECH-019,2023-07-20,Routine check
+LEK-0011,Lekki Depot,Heat Exchanger,EQ-9374,2023-03-31,Under Maintenance,1968.8,420.7,157.6,TECH-004,2023-10-13,Routine check
+LEK-0012,Lekki Depot,Heat Exchanger,EQ-7388,2023-06-15,Operational,6500.3,271.2,141.8,TECH-005,2023-07-26,
+LEK-0013,Lekki Depot,Compressor,EQ-5273,2023-08-07,Operational,793.1,365.8,72.6,TECH-006,2024-01-14,Routine check
+LEK-0014,Lekki Depot,Heat Exchanger,EQ-9975,2023-04-21,Operational,212.5,448.8,115.5,TECH-001,2024-06-11,Routine check
+LEK-0015,Lekki Depot,Pump,EQ-4160,2023-09-03,Decommissioned,7204.8,333.1,39.3,TECH-011,2024-07-30,Oil change completed
+LEK-0016,Lekki Depot,Heat Exchanger,EQ-5419,2023-12-31,Under Maintenance,1519.9,448.7,102.0,TECH-002,2023-09-01,Calibration performed
+LEK-0017,Lekki Depot,Pump,EQ-2839,2023-01-24,Standby,1316.3,419.2,129.5,TECH-011,2023-07-09,
+LEK-0018,Lekki Depot,Valve,EQ-2063,2023-04-01,Operational,7935.5,152.4,166.4,TECH-015,2023-09-04,Oil change completed
+LEK-0019,Lekki Depot,Compressor,EQ-8243,2023-08-15,Operational,4873.0,267.7,126.9,TECH-002,2024-12-06,Oil change completed
+LEK-0020,Lekki Depot,Valve,EQ-8998,2023-02-20,Operational,4427.4,462.3,68.4,TECH-003,2024-07-12,Routine check
+LEK-0021,Lekki Depot,Heat Exchanger,EQ-6061,2023-10-30,Operational,2582.3,362.1,141.5,TECH-018,2024-06-12,Routine check
+LEK-0022,Lekki Depot,Compressor,EQ-3336,2023-09-01,Operational,2391.3,459.2,151.7,TECH-015,2024-01-14,Routine check
+LEK-0023,Lekki Depot,Valve,EQ-6631,2023-06-27,Decommissioned,4724.3,189.9,162.7,TECH-001,2024-05-03,Oil change completed
+LEK-0024,Lekki Depot,Generator,EQ-8538,2023-01-25,Operational,1283.4,319.6,132.5,TECH-010,2023-05-23,
+LEK-0025,Lekki Depot,Heat Exchanger,EQ-5854,2023-11-04,Operational,1407.9,200.3,77.6,TECH-017,2023-08-06,Routine check
+LEK-0026,Lekki Depot,Valve,EQ-1581,2023-01-14,Decommissioned,1438.0,152.9,152.5,TECH-005,2024-04-30,Calibration performed
+LEK-0027,Lekki Depot,Generator,EQ-1092,2023-06-17,Operational,6925.7,211.8,21.0,TECH-019,2023-05-09,Filter replaced
+LEK-0028,Lekki Depot,Valve,EQ-7063,2023-08-02,Operational,3071.1,159.7,455.38511921284424,TECH-010,2024-02-24,Routine check
+LEK-0029,Lekki Depot,Pump,EQ-4887,2023-12-26,Operational,2022.4,124.2,163.1,TECH-010,2023-03-28,Oil change completed
+LEK-0030,Lekki Depot,Compressor,EQ-5162,2023-07-29,Decommissioned,7410.1,107.7,59.7,TECH-003,2024-08-25,Filter replaced
+LEK-0031,Lekki Depot,Valve,EQ-9061,2023-11-07,Operational,2036.5,329.7,127.6,TECH-017,2024-04-21,Routine check
+LEK-0032,Lekki Depot,Separator,EQ-4638,2023-02-12,Operational,6827.4,418.7,72.1,TECH-004,2023-02-22,Routine check
+LEK-0033,Lekki Depot,Compressor,EQ-6958,2023-05-15,Operational,755.6,251.4,68.8,TECH-017,2023-08-21,Oil change completed
+LEK-0034,Lekki Depot,Compressor,EQ-9149,2023-10-15,Standby,1373.7,55.6,119.0,TECH-010,2023-10-30,Filter replaced
+LEK-0035,Lekki Depot,Valve,EQ-6342,2023-05-26,Operational,677.7,455.9,66.2,TECH-003,2023-05-16,Routine check
+LEK-0036,Lekki Depot,Separator,EQ-5260,2023-12-11,Under Maintenance,6158.7,363.2,128.5,TECH-009,2023-03-12,Minor vibration noted
+LEK-0037,Lekki Depot,Generator,EQ-6725,2023-12-17,Operational,8698.1,-999.0,90.5,TECH-006,2024-10-17,Filter replaced
+LEK-0038,Lekki Depot,Valve,EQ-7206,2023-06-06,Operational,3411.1,97.9,115.1,TECH-003,2023-08-12,Routine check
+LEK-0039,Lekki Depot,Valve,EQ-3275,2023-08-16,Standby,3114.7,231.2,165.9,TECH-007,2024-08-11,Filter replaced
+LEK-0040,Lekki Depot,Heat Exchanger,EQ-7464,2023-01-31,Operational,6635.6,368.4,144.8,TECH-016,2024-11-03,Calibration performed
+LEK-0041,Lekki Depot,Valve,EQ-8699,2023-05-10,Operational,1535.2,77.5,132.0,TECH-010,2023-05-24,Calibration performed
+LEK-0042,Lekki Depot,Generator,EQ-8334,2023-05-17,Operational,5394.8,287.6,39.5,TECH-014,2023-09-23,Minor vibration noted
+LEK-0043,Lekki Depot,Heat Exchanger,EQ-4512,2023-01-30,Operational,1861.5,389.1,67.3,TECH-007,2023-06-16,Oil change completed
+LEK-0044,Lekki Depot,Valve,EQ-8485,2023-12-11,Operational,6226.5,494.0,75.3,TECH-006,2023-03-17,Routine check
+LEK-0045,Lekki Depot,Separator,EQ-1394,2023-04-07,Operational,6449.6,287.4,157.7,TECH-007,2024-10-23,Filter replaced
+LEK-0046,Lekki Depot,Heat Exchanger,EQ-1593,2023-11-19,Standby,4449.3,138.6,95.4,TECH-014,2024-12-23,
+LEK-0047,Lekki Depot,Valve,EQ-5345,2023-11-09,Operational,1090.5,499.0,89.3,TECH-016,2024-12-29,Calibration performed
+LEK-0048,Lekki Depot,Compressor,EQ-6268,2023-12-01,Operational,5027.3,342.8,135.7,TECH-008,2024-02-15,Calibration performed
+LEK-0049,Lekki Depot,Generator,EQ-9038,2023-07-17,Operational,8730.1,128.8,151.7,TECH-012,2024-06-07,Oil change completed
+LEK-0050,Lekki Depot,Generator,EQ-5464,2023-09-21,Under Maintenance,6016.2,310.3,113.0,TECH-010,2023-04-25,Filter replaced
+LEK-0051,Lekki Depot,Pump,EQ-3210,2023-12-04,Operational,5868.2,427.9,81.8,TECH-001,2024-06-15,Filter replaced
+LEK-0052,Lekki Depot,Generator,EQ-5798,2023-08-08,Standby,2402.9,124.1,70.8,TECH-020,2023-06-29,Routine check
+LEK-0053,Lekki Depot,Separator,EQ-6803,2023-09-19,Operational,1997.7,300.5,64.5,TECH-016,2023-08-07,Minor vibration noted
+LEK-0054,Lekki Depot,Separator,EQ-1696,2023-11-09,Decommissioned,7077.1,414.3,111.3,TECH-013,2024-12-12,Routine check
+LEK-0055,Lekki Depot,Valve,EQ-1308,2023-10-08,Operational,7508.4,152.6,40.3,TECH-017,2024-04-30,Minor vibration noted
+LEK-0056,Lekki Depot,Valve,EQ-8293,2023-12-09,Operational,6137.5,381.7,33.0,TECH-018,2023-06-07,Oil change completed
+LEK-0057,Lekki Depot,Valve,EQ-3033,2023-12-14,Operational,322.1,365.6,82.8,TECH-007,2023-07-28,Minor vibration noted
+LEK-0058,Lekki Depot,Generator,EQ-2520,2023-04-03,Standby,5210.7,278.1,31.3,TECH-011,2024-02-03,Minor vibration noted
+LEK-0059,Lekki Depot,Generator,EQ-5390,2023-10-14,Operational,3513.1,79.5,134.2,,2024-07-04,Oil change completed
+LEK-0060,Lekki Depot,Generator,EQ-6625,2023-10-27,Operational,7360.0,248.7,106.2,TECH-014,2023-06-17,Oil change completed
+LEK-0061,Lekki Depot,Generator,EQ-5170,2023-04-06,Standby,402.9,354.3,88.8,TECH-020,2024-08-14,Oil change completed
+LEK-0062,Lekki Depot,Heat Exchanger,EQ-6160,2023-05-15,Operational,2384.0,255.3,141.2,TECH-009,2023-10-10,Minor vibration noted
+LEK-0063,Lekki Depot,Generator,EQ-8502,2023-02-14,Operational,3177.5,334.9,40.2,,2024-12-16,Routine check
+LEK-0064,Lekki Depot,Heat Exchanger,EQ-2088,2023-04-06,Decommissioned,2339.4,367.5,33.8,TECH-004,2024-02-27,Minor vibration noted
+LEK-0065,Lekki Depot,Generator,EQ-9766,2023-04-30,Operational,4151.4,450.4,79.6,TECH-020,2023-11-06,Minor vibration noted
+LEK-0066,Lekki Depot,Valve,EQ-2484,2023-07-15,Operational,8086.7,93.8,96.0,TECH-007,2024-11-05,Routine check
+LEK-0067,Lekki Depot,Valve,EQ-1846,2023-02-22,Operational,3091.8,50.3,118.5,TECH-007,2023-02-09,Filter replaced
+LEK-0068,Lekki Depot,Separator,EQ-3935,2023-07-27,Standby,6222.8,406.4,120.4,TECH-006,2023-06-20,Filter replaced
+LEK-0069,Lekki Depot,Pump,EQ-8753,2023-06-08,Operational,3316.3,223.6,35.4,TECH-006,2023-03-03,Minor vibration noted
+LEK-0070,Lekki Depot,Heat Exchanger,EQ-7660,2023-10-04,Operational,6848.0,203.3,35.4,TECH-012,2023-10-22,Oil change completed
+LEK-0071,Lekki Depot,Separator,EQ-9119,2023-07-29,Operational,4175.3,280.4,54.2,TECH-002,2023-11-24,Routine check
+LEK-0067,Lekki Depot,Compressor,EQ-6993,2023-07-17,Operational,2130.1,175.6,168.1,TECH-005,2024-01-30,Oil change completed
+LEK-0073,Lekki Depot,Compressor,EQ-3947,2023-09-03,Operational,2230.4,291.4,59.4,TECH-007,2023-04-02,Routine check
+LEK-0074,Lekki Depot,Generator,EQ-6968,2023-04-02,Decommissioned,5421.4,192.2,92.4,TECH-002,2023-11-02,
+LEK-0075,Lekki Depot,Valve,EQ-1029,2023-11-20,Operational,4085.8,109.1,102.4,TECH-010,2023-07-19,Filter replaced
+LEK-0076,Lekki Depot,Valve,EQ-6386,2023-02-24,Operational,7295.3,338.3,43.9,TECH-005,2023-04-18,Minor vibration noted
+LEK-0077,Lekki Depot,Heat Exchanger,EQ-7425,2023-11-12,Decommissioned,7758.3,388.4,165.3,TECH-012,2023-06-09,Routine check
+LEK-0078,Lekki Depot,Generator,EQ-7205,2023-11-13,Operational,3831.2,189.2,170.0,TECH-004,2024-08-06,Filter replaced
+LEK-0079,Lekki Depot,Compressor,EQ-3149,2023-11-21,Operational,1825.6,365.0,22.0,TECH-020,2024-05-09,Oil change completed
+LEK-0080,Lekki Depot,Heat Exchanger,EQ-9846,2023-07-03,Operational,8173.4,397.6,173.9,TECH-001,2024-05-25,Routine check
+LEK-0081,Lekki Depot,Separator,EQ-5735,2023-10-31,Operational,2027.0,212.6,22.9,TECH-009,2023-02-19,Routine check
+LEK-0077,Lekki Depot,Pump,EQ-6982,2023-02-02,Operational,6787.5,442.1,78.7,TECH-018,2023-07-04,Routine check
+LEK-0083,Lekki Depot,Generator,EQ-8492,2023-02-16,Operational,5131.7,475.1,118.9,TECH-014,2023-02-20,Routine check
+LEK-0084,Lekki Depot,Compressor,EQ-9412,2023-11-09,Under Maintenance,1181.0,68.7,150.3,TECH-008,2023-06-12,Oil change completed
+LEK-0085,Lekki Depot,Valve,EQ-4975,2023-09-26,Standby,4217.1,218.0,38.9,TECH-012,2024-09-01,Calibration performed
+LEK-0086,Lekki Depot,Pump,EQ-6965,2023-03-28,Standby,5255.9,430.8,127.8,TECH-010,2023-08-28,
+LEK-0087,Lekki Depot,Separator,EQ-2809,2023-01-05,Operational,3857.9,360.0,27.8,TECH-014,2023-09-20,Routine check
+LEK-0088,Lekki Depot,Compressor,EQ-1605,2023-09-24,Operational,5371.5,223.4,140.8,TECH-008,2024-06-18,Minor vibration noted
+LEK-0089,Lekki Depot,Compressor,EQ-9464,2023-11-29,Operational,1495.2,494.1,47.8,TECH-013,2023-09-28,Oil change completed
+LEK-0090,Lekki Depot,Valve,EQ-6791,2023-08-29,Under Maintenance,8335.3,253.4,179.7,TECH-008,2024-09-05,Calibration performed
+LEK-0091,Lekki Depot,Separator,EQ-3176,2023-12-15,Operational,2657.0,326.3,139.0,TECH-009,2023-04-26,Filter replaced
+LEK-0092,Lekki Depot,Valve,EQ-8571,2023-11-18,Under Maintenance,7794.0,190.4,25.1,TECH-012,2023-05-25,
+LEK-0093,Lekki Depot,Pump,EQ-8456,2023-07-22,Operational,443.0,370.7,165.7,TECH-015,2023-12-05,Filter replaced
+LEK-0094,Lekki Depot,Pump,EQ-6666,2023-06-20,Operational,6540.1,389.2,96.2,TECH-011,2024-07-12,Routine check
+LEK-0095,Lekki Depot,Separator,EQ-5208,2023-10-22,Operational,2872.1,340.6,144.6,TECH-018,2024-06-15,Filter replaced
+LEK-0096,Lekki Depot,Heat Exchanger,EQ-5018,2023-01-07,Standby,4923.7,102.6,83.0,TECH-016,2023-02-23,Minor vibration noted
+LEK-0097,Lekki Depot,Separator,EQ-8555,2023-08-27,Under Maintenance,2046.6,161.9,47.9,TECH-006,2024-06-26,
+LEK-0098,Lekki Depot,Generator,EQ-6995,2023-10-26,Operational,4490.1,118.0,38.1,TECH-007,2024-12-24,Minor vibration noted
+LEK-0099,Lekki Depot,Heat Exchanger,EQ-8271,2023-04-26,Standby,5119.8,105.2,87.3,TECH-018,2023-07-23,Routine check
+LEK-0100,Lekki Depot,Generator,EQ-6090,2023-08-10,Operational,4749.1,207.3,112.5,TECH-017,2023-10-03,Routine check

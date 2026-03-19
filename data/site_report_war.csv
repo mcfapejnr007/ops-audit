@@ -1,0 +1,101 @@
+record_id,site,equipment_type,equipment_id,inspection_date,status,operating_hours,pressure_psi,temperature_c,technician_id,maintenance_due,notes
+WAR-0001,Warri Station,Separator,EQ-7043,2023-03-23,Under Maintenance,711.4,143.2,83.5,TECH-014,2024-09-27,Routine check
+WAR-0002,Warri Station,Pump,EQ-7186,2023-06-27,Operational,1123.7,141.3,27.8,TECH-012,2024-09-26,Minor vibration noted
+WAR-0003,Warri Station,Generator,EQ-1430,2023-08-29,Decommissioned,7973.5,349.9,142.5,TECH-013,2023-12-21,Routine check
+WAR-0004,Warri Station,Compressor,EQ-3913,2023-11-19,Operational,2091.4,183.4,111.9,TECH-015,2024-06-04,Routine check
+WAR-0005,Warri Station,Generator,EQ-6945,2023-05-17,Operational,4917.5,81.3,108.1,TECH-019,2023-03-19,Routine check
+WAR-0006,Warri Station,Generator,EQ-4602,2023-11-05,Under Maintenance,6276.9,220.2,98.5,TECH-020,2024-05-24,Filter replaced
+WAR-0007,Warri Station,Compressor,EQ-2942,2023-12-04,Operational,4406.9,474.8,116.8,TECH-013,2023-09-13,Routine check
+WAR-0003,Warri Station,Separator,EQ-5878,2023-01-15,Operational,936.7,440.0,63.6,TECH-014,2023-08-07,Oil change completed
+WAR-0009,Warri Station,Heat Exchanger,EQ-5139,2023-02-17,Operational,4428.2,85.7,132.0,TECH-019,2024-05-06,Filter replaced
+WAR-0010,Warri Station,Heat Exchanger,EQ-2539,2023-11-11,Operational,4992.4,394.2,156.5,TECH-004,2024-07-04,Routine check
+WAR-0011,Warri Station,Valve,EQ-3660,2023-01-09,Operational,4848.4,68.0,147.4,TECH-002,2023-05-27,Minor vibration noted
+WAR-0012,Warri Station,Separator,EQ-9974,2023-09-14,Under Maintenance,3021.4,404.9,104.9,TECH-016,2024-02-16,Routine check
+WAR-0013,Warri Station,Compressor,EQ-6349,2023-12-15,Standby,1121.9,153.9,96.8,TECH-001,2024-03-29,
+WAR-0014,Warri Station,Separator,EQ-2108,2023-12-20,Operational,2605.1,491.3,122.5,TECH-003,2023-09-12,Calibration performed
+WAR-0015,Warri Station,Separator,EQ-8474,2023-02-25,Operational,3001.5,124.9,66.4,TECH-002,2023-03-06,Oil change completed
+WAR-0016,Warri Station,Heat Exchanger,EQ-3837,2023-06-03,Operational,5212.3,370.8,48.3,TECH-012,2023-12-20,
+WAR-0017,Warri Station,Heat Exchanger,EQ-5615,2023-08-14,Operational,973.8,229.4,123.2,TECH-012,2023-08-30,Minor vibration noted
+WAR-0018,Warri Station,Pump,EQ-9204,2023-01-21,Standby,8390.1,269.2,156.2,TECH-014,2024-04-10,Routine check
+WAR-0019,Warri Station,Valve,EQ-2961,2023-01-16,Operational,1202.7,208.4,161.9,TECH-002,2024-01-23,Minor vibration noted
+WAR-0020,Warri Station,Generator,EQ-1725,2023-03-16,Operational,5530.0,80.8,101.6,TECH-007,2024-06-01,Oil change completed
+WAR-0021,Warri Station,Valve,EQ-2693,2023-03-26,Operational,3057.7,424.1,152.3,TECH-006,2024-09-22,Minor vibration noted
+WAR-0022,Warri Station,Generator,EQ-6838,2023-01-01,Standby,5381.1,448.6,113.3,TECH-006,2024-10-21,Minor vibration noted
+WAR-0023,Warri Station,Separator,EQ-7468,2023-08-15,Operational,6069.1,447.9,131.5,TECH-017,2023-11-07,Oil change completed
+WAR-0024,Warri Station,Compressor,EQ-9411,2023-01-26,Under Maintenance,6408.5,95.1,61.0,TECH-001,2023-07-08,Oil change completed
+WAR-0025,Warri Station,Valve,EQ-5631,2023-11-05,Operational,6327.0,432.2,105.2,,2024-04-14,Routine check
+WAR-0026,Warri Station,Pump,EQ-8761,2023-09-29,Under Maintenance,3303.7,139.1,79.6,TECH-006,2024-09-11,Routine check
+WAR-0027,Warri Station,Compressor,EQ-3781,2023-11-26,Operational,4862.2,63.4,175.6,TECH-020,2023-07-29,Routine check
+WAR-0028,Warri Station,Compressor,EQ-8825,2023-12-03,Operational,8628.3,457.0,41.8,TECH-001,2023-09-20,Routine check
+WAR-0029,Warri Station,Separator,EQ-7087,2023-01-04,Operational,2116.5,206.4,154.3,TECH-002,2024-07-31,Minor vibration noted
+WAR-0030,Warri Station,Valve,EQ-5624,2023-11-03,Operational,4870.1,205.9,115.7,TECH-011,2023-11-19,Routine check
+WAR-0031,Warri Station,Valve,EQ-6388,2023-08-15,Operational,3373.3,421.7,115.0,TECH-018,2024-07-20,Calibration performed
+WAR-0032,Warri Station,Heat Exchanger,EQ-6674,2023-12-07,Operational,7894.1,220.4,41.6,TECH-014,2024-07-15,Calibration performed
+WAR-0033,Warri Station,Heat Exchanger,EQ-6623,2023-02-25,Operational,5649.4,273.7,366.4248335861529,TECH-002,2023-11-27,Oil change completed
+WAR-0034,Warri Station,Heat Exchanger,EQ-3319,2023-05-27,Operational,7510.0,89.4,145.2,TECH-015,2023-12-07,Minor vibration noted
+WAR-0035,Warri Station,Valve,EQ-5753,2023-08-11,Operational,8161.5,255.9,163.2,TECH-011,2024-05-05,Filter replaced
+WAR-0036,Warri Station,Pump,EQ-2631,2023-05-21,Operational,6444.9,442.7,164.0,TECH-017,2024-05-31,Filter replaced
+WAR-0037,Warri Station,Separator,EQ-9212,2023-10-20,Operational,6270.7,208.0,166.6,TECH-005,2023-07-09,Routine check
+WAR-0038,Warri Station,Heat Exchanger,EQ-3580,2023-05-31,Operational,7925.1,99.1,52.0,TECH-013,2023-05-31,
+WAR-0039,Warri Station,Separator,EQ-1286,2023-08-01,Operational,4978.6,398.8,167.9,TECH-005,2024-03-31,Oil change completed
+WAR-0040,Warri Station,Heat Exchanger,EQ-9476,2023-02-27,Operational,2982.1,419.8,174.2,TECH-006,2024-04-26,Filter replaced
+WAR-0041,Warri Station,Heat Exchanger,EQ-6533,2023-04-08,Operational,5445.8,458.1,161.1,TECH-010,2024-01-06,Routine check
+WAR-0042,Warri Station,Pump,EQ-9639,2023-12-19,Operational,3108.6,474.7,155.8,TECH-009,2023-02-28,Routine check
+WAR-0043,Warri Station,Heat Exchanger,EQ-3221,2023-11-29,Operational,7170.3,477.1,100.3,TECH-005,2024-08-25,Routine check
+WAR-0044,Warri Station,Heat Exchanger,EQ-9135,2023-03-02,Operational,6959.1,473.0,120.8,,2023-12-14,Minor vibration noted
+WAR-0045,Warri Station,Pump,EQ-1643,2023-01-14,Operational,8186.8,101.5,65.5,TECH-016,2024-02-29,Oil change completed
+WAR-0046,Warri Station,Generator,EQ-4690,2023-11-17,Decommissioned,5320.3,232.8,129.0,TECH-002,2024-07-17,Routine check
+WAR-0047,Warri Station,Separator,EQ-4407,2023-08-21,Operational,3695.1,312.9,41.0,TECH-012,2023-09-18,Routine check
+WAR-0048,Warri Station,Pump,EQ-9845,2023-11-14,Standby,452.3,-999.0,91.7,TECH-013,2023-06-01,Oil change completed
+WAR-0049,Warri Station,Generator,EQ-4574,2023-03-14,Operational,7518.3,449.4,87.4,TECH-006,2023-12-24,
+WAR-0050,Warri Station,Compressor,EQ-3860,2023-04-26,Operational,1861.3,91.0,71.9,TECH-016,2024-05-02,Routine check
+WAR-0051,Warri Station,Pump,EQ-1598,2023-12-10,Under Maintenance,2281.3,436.6,51.7,TECH-001,2024-03-07,Filter replaced
+WAR-0052,Warri Station,Generator,EQ-7547,2023-08-08,Operational,6652.3,110.3,137.1,TECH-011,2024-08-13,
+WAR-0053,Warri Station,Compressor,EQ-8787,2023-02-03,Operational,7358.1,231.1,111.1,TECH-018,2024-08-02,Filter replaced
+WAR-0054,Warri Station,Heat Exchanger,EQ-3577,2023-07-02,Operational,5066.8,305.0,45.5,TECH-013,2024-09-22,
+WAR-0055,Warri Station,Valve,EQ-8624,2023-02-20,Operational,7761.4,65.9,88.1,TECH-014,2024-03-20,Minor vibration noted
+WAR-0056,Warri Station,Separator,EQ-4240,2023-07-29,Operational,2676.6,78.9,87.4,TECH-013,2024-06-10,Minor vibration noted
+WAR-0057,Warri Station,Valve,EQ-6299,2023-03-03,Operational,2869.2,61.5,97.2,TECH-006,2024-01-26,Routine check
+WAR-0058,Warri Station,Generator,EQ-1669,2023-07-12,Operational,8576.4,385.0,31.8,TECH-016,2023-10-20,Routine check
+WAR-0059,Warri Station,Valve,EQ-3826,2023-09-13,Operational,8573.7,389.4,96.4,TECH-001,2024-09-14,Routine check
+WAR-0060,Warri Station,Valve,EQ-9738,2023-08-15,Operational,7085.5,309.7,80.4,TECH-009,2024-11-24,Oil change completed
+WAR-0061,Warri Station,Compressor,EQ-9626,2023-03-04,Under Maintenance,5838.1,375.4,101.7,TECH-004,2024-03-28,Minor vibration noted
+WAR-0062,Warri Station,Generator,EQ-2255,2023-10-06,Operational,7129.1,303.7,135.5,TECH-019,2023-12-04,Routine check
+WAR-0063,Warri Station,Generator,EQ-7404,2023-08-01,Operational,2855.5,268.7,78.4,TECH-017,2024-12-26,
+WAR-0064,Warri Station,Pump,EQ-7506,2023-02-16,Under Maintenance,4135.5,462.6,73.0,TECH-015,2024-05-09,Calibration performed
+WAR-0065,Warri Station,Generator,EQ-3565,2023-06-13,Operational,5050.6,218.9,48.4,TECH-020,2024-07-12,Filter replaced
+WAR-0066,Warri Station,Separator,EQ-5396,2023-12-18,Decommissioned,4958.7,301.0,128.7,TECH-004,2023-05-30,Calibration performed
+WAR-0067,Warri Station,Pump,EQ-6509,2023-03-27,Operational,8721.7,315.6,122.7,TECH-016,2024-03-24,Oil change completed
+WAR-0068,Warri Station,Separator,EQ-7240,2023-04-25,Under Maintenance,8711.8,404.6,176.8,TECH-012,2023-11-28,Oil change completed
+WAR-0069,Warri Station,Compressor,EQ-3469,2023-02-27,Operational,3595.1,173.8,24.0,TECH-009,2024-05-02,Calibration performed
+WAR-0070,Warri Station,Generator,EQ-6073,2023-09-23,Operational,2582.6,345.8,133.3,TECH-010,2023-03-17,Minor vibration noted
+WAR-0071,Warri Station,Compressor,EQ-4154,2023-04-04,Standby,2686.5,245.2,87.3,TECH-020,2024-06-08,Routine check
+WAR-0072,Warri Station,Valve,EQ-2693,2023-09-12,Decommissioned,4347.4,282.2,37.4,TECH-014,2024-11-06,Filter replaced
+WAR-0073,Warri Station,Separator,EQ-1425,2023-09-25,Operational,202.1,401.2,35.4,TECH-013,2023-07-26,Routine check
+WAR-0074,Warri Station,Separator,EQ-7741,2023-02-04,Standby,5245.5,106.0,105.5,TECH-010,2024-03-28,Minor vibration noted
+WAR-0075,Warri Station,Pump,EQ-4876,2023-11-03,Operational,562.0,273.1,153.7,TECH-014,2024-02-15,Minor vibration noted
+WAR-0076,Warri Station,Generator,EQ-6748,2023-12-17,Operational,1604.9,380.6,29.4,TECH-013,2023-04-13,Calibration performed
+WAR-0077,Warri Station,Valve,EQ-1267,2023-05-13,Decommissioned,3459.9,270.2,69.5,TECH-004,2024-04-07,Calibration performed
+WAR-0078,Warri Station,Valve,EQ-2267,2023-04-08,Operational,448.5,396.5,61.8,TECH-011,2023-12-14,Routine check
+WAR-0079,Warri Station,Heat Exchanger,EQ-1569,2023-02-25,Under Maintenance,1042.2,290.7,123.9,TECH-006,2024-05-31,Calibration performed
+WAR-0080,Warri Station,Compressor,EQ-2774,2023-06-16,Decommissioned,185.1,375.6,74.5,TECH-010,2024-05-14,Oil change completed
+WAR-0081,Warri Station,Valve,EQ-1280,2023-10-15,Operational,2515.5,165.9,144.6,TECH-013,2024-09-05,Routine check
+WAR-0082,Warri Station,Generator,EQ-5356,2023-08-19,Standby,6469.1,327.2,105.6,,2024-07-27,Filter replaced
+WAR-0083,Warri Station,Heat Exchanger,EQ-8698,2023-10-17,Standby,6470.3,94.1,68.9,TECH-006,2024-09-15,Routine check
+WAR-0084,Warri Station,Generator,EQ-4232,2023-12-24,Operational,3553.0,461.6,132.9,TECH-016,2024-10-15,Routine check
+WAR-0085,Warri Station,Heat Exchanger,EQ-8675,2023-02-28,Standby,4728.2,160.1,165.3,TECH-013,2024-02-08,Routine check
+WAR-0086,Warri Station,Heat Exchanger,EQ-8218,2023-02-18,Under Maintenance,3371.7,385.9,158.3,TECH-005,2023-12-12,Filter replaced
+WAR-0087,Warri Station,Compressor,EQ-6558,2023-05-31,Operational,4308.0,188.8,40.2,TECH-016,2024-02-17,Routine check
+WAR-0088,Warri Station,Valve,EQ-2043,2023-07-07,Operational,1149.1,220.7,108.3,TECH-001,2023-06-19,Oil change completed
+WAR-0089,Warri Station,Separator,EQ-7180,2023-07-13,Operational,7994.4,459.8,52.7,TECH-018,2024-12-03,Routine check
+WAR-0090,Warri Station,Pump,EQ-3114,2023-02-13,Operational,7327.1,416.6,84.3,TECH-019,2024-05-03,Filter replaced
+WAR-0091,Warri Station,Pump,EQ-5144,2023-02-11,Operational,6616.0,309.2,166.8,TECH-003,2023-02-05,Routine check
+WAR-0092,Warri Station,Valve,EQ-7711,2023-02-05,Standby,2287.5,334.2,24.2,TECH-016,2023-08-23,Routine check
+WAR-0093,Warri Station,Generator,EQ-1285,2023-09-06,Operational,5709.1,392.4,85.1,TECH-008,2023-07-28,Calibration performed
+WAR-0094,Warri Station,Generator,EQ-4519,2023-05-07,Operational,5154.0,468.5,52.5,TECH-011,2024-01-17,Filter replaced
+WAR-0095,Warri Station,Valve,EQ-7965,2023-03-14,Operational,5286.2,186.8,121.9,TECH-002,2024-02-25,Filter replaced
+WAR-0091,Warri Station,Separator,EQ-2562,2023-09-15,Under Maintenance,1923.9,232.7,123.0,TECH-009,2023-08-28,Oil change completed
+WAR-0097,Warri Station,Heat Exchanger,EQ-3211,2023-05-05,Operational,5820.8,159.2,72.2,TECH-004,2024-07-08,Routine check
+WAR-0098,Warri Station,Valve,EQ-3716,2023-05-19,Operational,5766.8,400.6,177.6,TECH-016,2024-09-14,Oil change completed
+WAR-0099,Warri Station,Separator,EQ-3602,2023-08-08,Operational,1986.1,320.1,65.2,TECH-017,2024-09-15,Calibration performed
+WAR-0100,Warri Station,Generator,EQ-9226,2023-09-28,Under Maintenance,4869.1,398.0,31.3,TECH-001,2024-11-03,Calibration performed
